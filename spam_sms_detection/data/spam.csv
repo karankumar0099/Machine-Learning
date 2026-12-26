@@ -1,0 +1,31 @@
+label,text,id
+spam,WINNER!! You have won a $1000 gift card. Click here to claim now!,s0
+spam,Urgent: Your bank account will be closed. Verify your PIN immediately at http://bit.ly/fakebank,s1
+spam,Free entry in a 2 million prize draw. Text YES to 12345 to enter,s2
+spam,Congratulations! You've been selected for a free vacation to Bahamas. Call now,s3
+spam,Your PayPal payment of $450 was suspicious. Confirm identity at secure-paypal-update.com,s4
+spam,Make money fast! Work from home earn $5000 weekly. No experience needed,s5
+spam,Congrats you won an iPhone 15. Click link to claim your prize today,s6
+spam,WARNING: Your account will be suspended unless you verify your SSN now,s7
+spam,Earn $300 daily by sharing your opinion. Sign up free today,s8
+spam,You have a pending delivery. Pay redelivery fee at track-package-now.com,s9
+spam,Hot singles in your area want to meet you tonight. Reply now,s10
+spam,Your credit card limit has been increased. Confirm at fake-bank-alert.net,s11
+spam,Get cheap prescription drugs without prescription. Order now,s12
+spam,This is your final notice. Pay your overdue bill immediately,s13
+spam,You are our lucky winner. Claim your reward at winprize.com,s14
+ham,"Hey, are we still on for dinner tonight at 7?",h0
+ham,Can you pick up milk on your way home?,h1
+ham,Meeting rescheduled to tomorrow at 10 AM. See you there,h2
+ham,Thanks for your help with the project yesterday,h3
+ham,Don't forget to call your mom on her birthday,h4
+ham,The movie starts at 8 PM. Let me know if you can make it,h5
+ham,"I'll be late for dinner, stuck in traffic",h6
+ham,Happy birthday! Hope you have a great day,h7
+ham,Can you send me the presentation slides when you get a chance?,h8
+ham,Gym class is canceled today. See you tomorrow,h9
+ham,What time does the store close on Sundays?,h10
+ham,Lunch at noon? Same place as usual,h11
+ham,"Thanks for the gift, I love it",h12
+ham,Flight is delayed by 2 hours. I'll update you,h13
+ham,Can you review my document before Friday?,h14
