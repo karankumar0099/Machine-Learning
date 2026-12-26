@@ -1,0 +1,21 @@
+movieId,title,genre
+M1,The Matrix,Sci-Fi
+M2,Inception,Sci-Fi
+M3,Interstellar,Sci-Fi
+M4,Titanic,Romance
+M5,The Notebook,Romance
+M6,Pride & Prejudice,Romance
+M7,The Godfather,Crime
+M8,The Dark Knight,Crime
+M9,Pulp Fiction,Crime
+M10,Toy Story,Animation
+M11,Frozen,Animation
+M12,Spirited Away,Animation
+M13,Avengers: Endgame,Action
+M14,John Wick,Action
+M15,Mad Max: Fury Road,Action
+M16,Parasite,Thriller
+M17,Gone Girl,Thriller
+M18,Se7en,Thriller
+M19,Forrest Gump,Drama
+M20,The Shawshank Redemption,Drama
